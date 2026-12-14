@@ -17,4 +17,7 @@ for (let i = 0; i <= 1250; i += i >= 250 ? 50 : 25) {
   };
 }
 
+// Experimental: shared-token impact test. The formula gives 0.75rem.
+spacing[150].value = '0.8125rem';
+
 export default { spacing };
